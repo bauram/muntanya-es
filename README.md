@@ -33,6 +33,8 @@ Abre `index.html` directamente en el navegador (doble clic, o `open index.html` 
 
 Sube toda esta carpeta tal cual a cualquier hosting estático (Netlify, GitHub Pages, etc.). No hay build step ni framework.
 
+**Estado actual:** repo en https://github.com/bauram/muntanya-es (público) y sitio publicado en **https://muntanya-es.netlify.app**. El repo aún no está enlazado al site de Netlify para auto-deploy en cada push — ver `CLAUDE.md` para el paso pendiente y los comandos de despliegue manual.
+
 ## Verificación
 
 Se comprobó de forma exhaustiva que las 6 páginas y el CSS no tienen ninguna referencia rota ni dependencia restante del CDN original (`cdn.prod.website-files.com`, `d3e54v103j8qbb.cloudfront.net`): 265 referencias de imagen/CSS/JS en el HTML + 12 en el CSS, todas resueltas a archivos locales reales. La comparación visual pixel-a-pixel contra capturas del sitio original no se pudo automatizar en este entorno (el navegador controlado no puede abrir rutas `file://` locales ni acceder a un servidor local del sandbox) — se recomienda una revisión visual manual abriendo `index.html` y comparando con https://muntanya.es antes de publicar.

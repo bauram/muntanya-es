@@ -1,3 +1,6 @@
 .DS_Store
 capturas/
 _verificacion/
+
+# Local Netlify folder
+.netlify
