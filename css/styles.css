@@ -7389,3 +7389,15 @@ figcaption {
     justify-self: start;
   }
 }
+
+/* Ajuste: en catalán/castellano las etiquetas del menú son más largas que en inglés
+   y con el margen de 40px (media >=1280px) el menú se partía en dos líneas.
+   Se reduce el tamaño y el espaciado solo para estos dos idiomas, reutilizando
+   valores ya existentes en el propio diseño (16px / 20px) para mantener coherencia. */
+@media screen and (min-width: 1280px) {
+  html[lang="ca"] .nav-link,
+  html[lang="es"] .nav-link {
+    margin-right: 20px;
+    font-size: 16px;
+  }
+}
