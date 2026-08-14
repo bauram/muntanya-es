@@ -4,3 +4,7 @@ _verificacion/
 
 # Local Netlify folder
 .netlify
+_to_delete/
+.optim-report.json
+_optim-capturas/
+*-backup-optim-*/
