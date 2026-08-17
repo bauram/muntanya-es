@@ -7400,3 +7400,6 @@ figcaption {
     font-size: 16px;
   }
 }
+
+/* Fix: home bottom 3-image gallery was stretched (img height locked to pixel attribute); restore natural aspect ratio */
+.div-block-2 .grid img{width:100%;height:auto;object-fit:cover;display:block;}
