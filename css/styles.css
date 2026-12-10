@@ -7395,7 +7395,8 @@ figcaption {
    valores ya existentes en el propio diseño (16px / 20px) para mantener coherencia. */
 @media screen and (min-width: 1280px) {
   html[lang="ca"] .nav-link,
-  html[lang="es"] .nav-link {
+  html[lang="es"] .nav-link,
+  html[lang="en"] .nav-link {
     margin-right: 20px;
     font-size: 16px;
   }
@@ -7403,3 +7404,6 @@ figcaption {
 
 /* Fix: home bottom 3-image gallery was stretched (img height locked to pixel attribute); restore natural aspect ratio */
 .div-block-2 .grid img{width:100%;height:auto;object-fit:cover;display:block;}
+
+/* Galeria: fotos no clicables (desactivar lightbox) */
+.split-gallery-lightbox-link,.gallery-lightbox-link{pointer-events:none;cursor:default;}
